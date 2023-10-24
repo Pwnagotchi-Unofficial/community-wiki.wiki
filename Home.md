@@ -8,7 +8,7 @@ Please note, that this wiki is community driven, that means there _might_ be few
 This section if focused for newcomers, you can find guides such as [Building your first Pwnagotchi](https://github.com/pwndevelopers/community-wiki/wiki#building-your-first-pwnagotchi), that will help you with getting your first device up and running. 
 
 ## Building your first Pwnagotchi
-[Guide 1]() by XYZ (_please tag_) - Comprehensive guide about getting your Pwny ready on _this_ hardware using _this_ image
+[Building your first budget Pwnagotchi](https://github.com/pwndevelopers/community-wiki/wiki/Building-your-first-budget-Pwnagotchi-using-RPi-0-W) by [N3ttX](https://github.com/ApplePie420) - Guide for beginners, that gets you up and running quickly, without any extra hardware (NO SCREEN)
 
 [Guide 2]() by XYZ (_please tag_) - Guide about getting your Pwny running on _that_ hardware using _this_ image with _those_ features
 
