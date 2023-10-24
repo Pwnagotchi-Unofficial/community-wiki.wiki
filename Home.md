@@ -5,7 +5,7 @@ The goal of this wiki is to provide as much information as possible to every Pwn
 Please note, that this wiki is community driven, that means there _might_ be few mistakes. If you spot one, please open [an Issue](https://github.com/pwndevelopers/community-wiki/issues). If you wish to contribute, feel free to do so. 
 
 # Getting Started
-This section if focused for newcomers, you can find guides such as [Building your first Pwnagotchi](https://github.com/pwndevelopers/community-wiki/wiki/_new#building-your-first-pwnagotchi), that will help you with getting your first device up and running. 
+This section if focused for newcomers, you can find guides such as [Building your first Pwnagotchi](https://github.com/pwndevelopers/community-wiki/wiki#building-your-first-pwnagotchi), that will help you with getting your first device up and running. 
 
 ## Building your first Pwnagotchi
 [Guide 1]() by XYZ (_please tag_) - Comprehensive guide about getting your Pwny ready on _this_ hardware using _this_ image
