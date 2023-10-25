@@ -21,7 +21,7 @@ You will need a computer with basically any OS. I run Linux (Manjaro Xfce), but 
 Next, we will need an image. The official one is no longer maintained, is outdated and contains a bug that prevents the AI mode from starting. Instead, we will be using a community built image from [wpa-2](https://github.com/wpa-2), that contains various fixes for AI mode and screens. You can download this image from [here](https://github.com/wpa-2/pwnagotchi/releases/tag/Fix), under Assets. Use software like 7-Zip, WinRAR or gunzip to extract the `.img` file from the archive.
 
 # Flashing the OS
-## Selecting OS iamge and media
+## Selecting OS image and media
 There isn't much to this, once you have extracted your `.img` file from the archive, plug in your SD card reader with microSD card in it, and run Imager. You will see windows similar to this:
 
 ![Raspberry Imager](https://github.com/pwndevelopers/community-wiki/assets/21370314/0a27501d-9bd5-464f-903b-811d8f15ba4a)
